@@ -1,0 +1,126 @@
+OrderID,CustomerID,CustomerName,City,ProductID,Category,Quantity,Price,Discount,PaymentMethod,OrderDate,Status
+1051,202,Hina,Karachi,519,Electronics,2.0,24293.0,0.0,Card,2025-02-07,Returned
+1092,200,Ahmed,Lahore,511,Clothing,2.0,30048.0,10.0,Card,2025-01-13,Completed
+1014,226,Ali,Multan,506,Grocery,3.0,38392.0,10.0,Bank Transfer,2025-01-31,Completed
+1071,204,Ali,,501,Grocery,3.0,1515.0,10.0,Card,2025-02-16,Cancelled
+1060,209,Usman,Islamabad,502,Clothing,2.0,28212.0,,Cash,2025-03-29,Returned
+1020,206,Ayesha,Karachi,516,Accessories,3.0,35461.0,5.0,Cash,2025-02-21,Returned
+1082,225,Ahmed,Lahore,504,Grocery,1.0,8915.0,,Cash,2025-02-25,Returned
+1086,208,Owais,Lahore,516,Electronics,1.0,46818.0,5.0,Card,2025-01-15,Returned
+1074,227,Usman,Lahore,516,Grocery,,47780.0,10.0,Cash,2025-01-29,Cancelled
+1074,206,Zara,Multan,516,Electronics,4.0,24333.0,10.0,Bank Transfer,2025-01-08,Cancelled
+1087,208,Ali,Karachi,501,Clothing,2.0,4658.0,,Bank Transfer,2025-01-05,Completed
+1099,207,Usman,Multan,501,Electronics,2.0,20809.0,,Card,2025-01-29,Completed
+1023,211,Ahmed,Multan,504,Clothing,4.0,7470.0,5.0,Bank Transfer,2025-02-16,Completed
+1002,201,Ali,Lahore,500,Electronics,4.0,7438.0,15.0,Bank Transfer,2025-03-09,Completed
+1021,200,Hina,Lahore,500,Clothing,4.0,21668.0,5.0,Card,2025-03-17,Cancelled
+1052,215,Usman,Multan,518,Electronics,1.0,,,Cash,2025-02-14,Returned
+1001,222,Bilal,Karachi,501,Accessories,3.0,20884.0,,Cash,2025-01-02,Cancelled
+1087,222,Ali,Islamabad,511,Electronics,1.0,18517.0,0.0,Cash,2025-01-27,Completed
+1029,229,Ahmed,Multan,505,Electronics,3.0,10844.0,,Card,2025-02-05,Cancelled
+1037,223,Sara,Karachi,503,Accessories,1.0,40534.0,0.0,Bank Transfer,2025-02-05,Returned
+1001,204,Owais,Lahore,510,Grocery,3.0,9202.0,15.0,Cash,2025-01-26,Returned
+1063,202,Fatima,Lahore,516,Grocery,1.0,884.0,5.0,Cash,2025-02-12,Cancelled
+1059,211,Ayesha,Karachi,505,Electronics,4.0,904.0,5.0,Card,2025-01-27,Cancelled
+1020,207,Fatima,Islamabad,504,Accessories,2.0,41443.0,0.0,Cash,2025-03-10,Cancelled
+1032,221,Ahmed,Lahore,519,Electronics,1.0,48426.0,5.0,Card,2025-01-20,Completed
+1075,226,Zara,Lahore,501,Clothing,3.0,29689.0,,Bank Transfer,2025-01-11,Cancelled
+1057,202,Zara,Lahore,505,Clothing,4.0,13263.0,10.0,Card,2025-03-15,Cancelled
+1021,200,Sara,Karachi,510,Electronics,1.0,18884.0,0.0,Card,2025-02-07,Cancelled
+1088,202,Ayesha,Multan,515,Grocery,1.0,33106.0,5.0,Card,2025-01-06,Returned
+1048,204,Bilal,Lahore,515,Grocery,4.0,10360.0,0.0,Card,2025-03-13,Returned
+1090,214,Sara,Multan,500,Electronics,1.0,39257.0,0.0,Bank Transfer,2025-01-23,Completed
+1058,213,Fatima,Islamabad,508,Electronics,2.0,15606.0,10.0,Bank Transfer,2025-02-16,Completed
+1041,202,Sara,Lahore,505,Clothing,1.0,24074.0,,Cash,2025-03-31,Returned
+1091,200,Fatima,Lahore,515,Grocery,2.0,24024.0,0.0,Bank Transfer,2025-02-15,Returned
+1059,204,Ali,Islamabad,502,Electronics,2.0,4136.0,5.0,Bank Transfer,2025-01-12,Returned
+1079,225,Zara,Lahore,519,Clothing,4.0,11416.0,15.0,Cash,2025-03-31,Cancelled
+1014,222,Ali,Multan,503,Grocery,1.0,5309.0,0.0,Bank Transfer,2025-01-13,Cancelled
+1061,213,Owais,Karachi,518,Accessories,4.0,32701.0,0.0,Card,2025-03-03,Returned
+1061,206,Ayesha,Multan,502,Clothing,1.0,13956.0,10.0,Card,2025-03-23,Cancelled
+1046,226,Bilal,Karachi,518,Grocery,1.0,48712.0,,Cash,2025-03-30,Cancelled
+1061,208,Fatima,Karachi,519,Grocery,3.0,39265.0,15.0,Cash,2025-03-01,Completed
+1050,214,Bilal,Multan,506,Clothing,1.0,35316.0,5.0,Cash,2025-02-12,Returned
+1054,214,Fatima,Multan,519,Accessories,4.0,45606.0,15.0,Card,2025-03-17,Returned
+1063,225,Ahmed,Multan,508,Clothing,2.0,17600.0,5.0,Bank Transfer,2025-03-09,Cancelled
+1002,209,Sara,Multan,500,Grocery,1.0,22449.0,,Card,2025-01-05,Returned
+1050,227,Owais,Islamabad,507,Electronics,3.0,5044.0,5.0,Cash,2025-02-06,Completed
+1006,212,Zara,Lahore,506,Electronics,4.0,38244.0,10.0,Bank Transfer,2025-03-13,Completed
+1020,218,Fatima,Karachi,517,Clothing,1.0,46043.0,10.0,Bank Transfer,2025-01-31,Completed
+1072,206,Bilal,Multan,507,Grocery,4.0,43283.0,10.0,Card,2025-01-09,Returned
+1038,216,Owais,Multan,500,Electronics,3.0,27157.0,10.0,Cash,2025-02-20,Returned
+1017,219,Hina,Multan,510,Grocery,3.0,36687.0,15.0,Card,2025-01-29,Returned
+1003,228,Hina,Islamabad,517,Clothing,4.0,47698.0,,Bank Transfer,2025-03-19,Returned
+1088,203,Ali,Multan,509,Electronics,1.0,7739.0,5.0,Card,2025-02-09,Returned
+1059,229,Zara,Multan,502,Grocery,2.0,14989.0,5.0,Card,2025-02-10,Completed
+1013,204,Ahmed,Multan,506,Electronics,3.0,49901.0,10.0,Cash,2025-03-27,Cancelled
+1008,222,Bilal,Lahore,515,Clothing,1.0,43625.0,10.0,Cash,2025-01-11,Completed
+1089,206,Sara,Islamabad,515,Grocery,1.0,29038.0,0.0,Bank Transfer,2025-01-23,Returned
+1052,212,Sara,Multan,519,Electronics,2.0,32549.0,,Card,2025-01-01,Completed
+1001,214,Bilal,Karachi,516,Clothing,3.0,37631.0,15.0,Card,2025-02-15,Returned
+1083,210,Ayesha,Karachi,501,Electronics,3.0,43444.0,5.0,Card,2025-01-21,Returned
+1091,228,Ahmed,Karachi,500,Electronics,1.0,8927.0,0.0,Bank Transfer,2025-03-31,Completed
+1059,203,Owais,Islamabad,515,Accessories,1.0,41848.0,0.0,Bank Transfer,2025-02-05,Returned
+1070,212,Fatima,Islamabad,511,Accessories,2.0,24785.0,5.0,Cash,2025-02-23,Cancelled
+1043,206,Ayesha,Karachi,504,Clothing,2.0,38126.0,15.0,Cash,2025-03-28,Returned
+1007,226,Fatima,Multan,504,Accessories,3.0,43308.0,0.0,Cash,2025-02-26,Cancelled
+1046,218,Fatima,Islamabad,508,Clothing,4.0,23428.0,0.0,Card,2025-01-01,Cancelled
+1034,221,Ayesha,Karachi,508,Accessories,3.0,19698.0,,Card,2025-03-04,Returned
+1077,227,Ali,Karachi,502,Electronics,1.0,20258.0,15.0,Cash,2025-02-23,Completed
+1080,201,Hina,Multan,518,Clothing,3.0,15754.0,0.0,Card,2025-02-24,Cancelled
+1035,209,Fatima,Lahore,515,Clothing,4.0,44738.0,15.0,Cash,2025-02-09,Completed
+1049,212,Ayesha,Islamabad,515,Electronics,2.0,1752.0,5.0,Bank Transfer,2025-01-15,Cancelled
+1003,229,Ayesha,Multan,502,Clothing,4.0,40264.0,10.0,Cash,2025-01-21,Returned
+1001,224,Usman,Karachi,519,Clothing,4.0,12673.0,0.0,Bank Transfer,2025-02-16,Returned
+1005,220,Ali,Karachi,500,Accessories,4.0,37941.0,,Card,2025-03-14,Cancelled
+1053,205,Zara,Multan,519,Clothing,2.0,27198.0,5.0,Cash,2025-02-22,Returned
+1003,227,Usman,Islamabad,510,Grocery,4.0,16281.0,15.0,Card,2025-01-09,Cancelled
+1053,227,Usman,Lahore,516,Electronics,4.0,13551.0,5.0,Bank Transfer,2025-03-15,Returned
+1092,211,Bilal,Lahore,507,Accessories,4.0,40149.0,0.0,Bank Transfer,2025-02-21,Completed
+1062,211,Hina,Karachi,503,Accessories,1.0,7449.0,15.0,Bank Transfer,2025-02-26,Returned
+1017,219,Ayesha,Islamabad,505,Grocery,4.0,42789.0,10.0,Card,2025-01-26,Completed
+1089,229,Hina,Lahore,507,Electronics,2.0,8517.0,5.0,Card,2025-02-10,Returned
+1043,229,Ahmed,Islamabad,519,Electronics,4.0,7441.0,0.0,Card,2025-02-04,Completed
+1033,210,Bilal,Islamabad,502,Accessories,4.0,26434.0,,Card,2025-03-04,Returned
+1073,225,Zara,Karachi,515,Clothing,2.0,23886.0,15.0,Bank Transfer,2025-01-25,Completed
+1061,222,Hina,Lahore,502,Accessories,4.0,10709.0,5.0,Bank Transfer,2025-03-31,Cancelled
+1099,227,Sara,Multan,517,Electronics,2.0,18215.0,5.0,Cash,2025-03-16,Cancelled
+1013,224,Fatima,Karachi,513,Grocery,4.0,29420.0,10.0,Cash,2025-02-07,Completed
+1094,206,Ahmed,Lahore,517,Accessories,2.0,32203.0,10.0,Card,2025-01-02,Returned
+1047,229,Ali,Lahore,501,Electronics,4.0,42818.0,,Bank Transfer,2025-01-07,Completed
+1014,200,Zara,Lahore,502,Accessories,4.0,5137.0,,Bank Transfer,2025-03-23,Returned
+1071,200,Ahmed,Lahore,515,Clothing,1.0,5354.0,0.0,Bank Transfer,2025-02-03,Cancelled
+1077,224,Fatima,Lahore,508,Accessories,1.0,43588.0,0.0,Cash,2025-01-17,Returned
+1086,226,Bilal,Islamabad,503,Accessories,4.0,38160.0,,Cash,2025-02-12,Cancelled
+1061,229,Fatima,Karachi,500,Electronics,4.0,40311.0,,Bank Transfer,2025-02-28,Returned
+1039,224,Usman,Islamabad,503,Electronics,3.0,49789.0,15.0,Bank Transfer,2025-02-20,Returned
+1084,219,Fatima,Multan,500,Electronics,2.0,20356.0,10.0,Bank Transfer,2025-02-23,Returned
+1079,212,Usman,Lahore,513,Accessories,3.0,22333.0,0.0,Cash,2025-01-24,Completed
+1081,208,Bilal,Karachi,515,Clothing,1.0,20463.0,10.0,Bank Transfer,2025-01-25,Completed
+1052,202,Owais,Lahore,519,Grocery,1.0,37432.0,10.0,Bank Transfer,2025-03-12,Cancelled
+1023,206,Usman,Karachi,507,Grocery,1.0,27669.0,,Card,2025-02-21,Cancelled
+1025,205,Ali,Islamabad,506,Electronics,1.0,8441.0,15.0,Card,2025-03-11,Completed
+1088,207,Fatima,Karachi,502,Electronics,4.0,14888.0,5.0,Cash,2025-03-29,Cancelled
+1059,226,Fatima,Multan,516,Accessories,1.0,6069.0,15.0,Bank Transfer,2025-02-02,Completed
+1040,208,Ali,Multan,500,Grocery,4.0,4800.0,15.0,Bank Transfer,2025-02-18,Returned
+1028,229,Sara,Karachi,515,Electronics,4.0,39537.0,10.0,Card,2025-01-29,Cancelled
+1014,204,Ayesha,Karachi,511,Clothing,1.0,37086.0,15.0,Cash,2025-03-04,Cancelled
+1044,200,Owais,Karachi,518,Clothing,1.0,12515.0,0.0,Card,2025-01-22,Completed
+1064,218,Zara,Karachi,513,Electronics,2.0,45502.0,10.0,Card,2025-01-26,Cancelled
+1088,209,Usman,Multan,505,Electronics,3.0,6754.0,0.0,Card,2025-01-28,Cancelled
+1070,211,Ali,Lahore,505,Grocery,1.0,17644.0,5.0,Card,2025-03-26,Returned
+1008,223,Bilal,Karachi,512,Grocery,2.0,24714.0,10.0,Bank Transfer,2025-02-18,Cancelled
+1087,214,Usman,Karachi,518,Accessories,2.0,40618.0,5.0,Bank Transfer,2025-03-12,Returned
+1000,226,Ayesha,Multan,507,Grocery,3.0,15683.0,10.0,Card,2025-03-22,Completed
+1007,221,Bilal,Multan,501,Clothing,4.0,6738.0,,Cash,2025-03-25,Cancelled
+1087,223,Ahmed,Islamabad,500,Clothing,1.0,6590.0,15.0,Cash,2025-02-18,Returned
+1062,208,Fatima,Karachi,514,Electronics,3.0,12137.0,,Cash,2025-01-20,Completed
+1010,219,Ahmed,Islamabad,500,Grocery,1.0,22915.0,5.0,Cash,2025-03-27,Cancelled
+1080,216,Usman,Multan,504,Accessories,2.0,24571.0,15.0,Card,2025-03-04,Completed
+1007,229,Ayesha,Multan,515,Clothing,2.0,45915.0,10.0,Bank Transfer,2025-03-02,Cancelled
+1034,216,Owais,Lahore,518,Clothing,4.0,43179.0,15.0,Cash,2025-02-18,Completed
+1020,206,Ayesha,Karachi,516,Accessories,3.0,35461.0,5.0,Cash,2025-02-21,Returned
+1082,225,Ahmed,Lahore,504,Grocery,1.0,8915.0,,Cash,2025-02-25,Returned
+1086,208,Owais,Lahore,516,Electronics,1.0,46818.0,5.0,Card,2025-01-15,Returned
+1074,227,Usman,Lahore,516,Grocery,2.0,47780.0,10.0,Cash,2025-01-29,Cancelled
+1074,206,Zara,Multan,516,Electronics,4.0,24333.0,10.0,Bank Transfer,2025-01-08,Cancelled

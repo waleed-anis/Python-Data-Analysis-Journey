@@ -1,0 +1,16 @@
+Order_ID,Order_Date,Customer_Name,City,Product,Quantity,Unit_Price,Discount_%,Payment_Method,Customer_Rating,Total_Sales,Discount_Amount,Final_Amount,Profit,Sales_Rep,Order_Status
+1001,2024-01-01,Ali,Karachi,Laptop,1,120000,10,Card,4.5,120000,12000.0,108000.0,3357.62,Hamza,Cancelled
+1002,2024-01-02,Sara,Lahore,Mobile,2,60000,0,Cash,4.0,120000,0.0,120000.0,27930.0,Hamza,Cancelled
+1003,2024-01-05,Ahmed,Islamabad,Keyboard,3,3000,5,Card,3.8,9000,450.0,8550.0,1335.49,,Shipped
+1004,2024-01-07,Zara,Karachi,Mouse,1,2000,0,Cash,4.2,2000,0.0,2000.0,219.06,Usman,Pending
+1005,2024-01-10,Bilal,Lahore,Monitor,1,25000,15,Card,4.7,25000,3750.0,21250.0,-964.61,Usman,Pending
+1006,2024-01-15,Hina,Quetta,Headphones,2,5000,0,Bank Transfer,3.5,10000,0.0,10000.0,-454.02,Hamza,Shipped
+1007,2024-01-18,Usman,Peshawar,Laptop,1,120000,20,Card,4.9,120000,24000.0,96000.0,-7648.39,,Pending
+1008,2024-01-20,Maryam,Karachi,Mobile,2,60000,5,Cash,4.1,120000,6000.0,114000.0,23160.43,Hamza,Shipped
+1009,2024-01-22,Owais,Lahore,Mouse,4,2000,0,,3.9,8000,0.0,8000.0,883.12,Hamza,Cancelled
+1010,2024-01-25,Ayesha,Islamabad,Keyboard,1,3000,10,Cash,4.3,3000,300.0,2700.0,399.13,Kiran,Shipped
+1011,2024-01-27,Ali,Karachi ,Monitor,1,25000,0,Card,,25000,0.0,25000.0,-2319.89,Kiran,Cancelled
+1012,2024-02-01,Sara,lahore,Headphones,3,5000,5,Bank Transfer,4.0,15000,750.0,14250.0,3412.43,Kiran,Cancelled
+1013,2024-02-03,Ahmed,,Laptop,1,999999,0,Card,4.8,999999,0.0,999999.0,191354.73,Usman,Delivered
+1014,,Zara,Islamabad,Mouse,2,2000,0,Cash,3.7,4000,0.0,4000.0,-102.73,,Shipped
+1005,2024-01-10,Bilal,Lahore,Monitor,1,25000,15,Card,4.6,25000,3750.0,21250.0,-772.68,,Delivered

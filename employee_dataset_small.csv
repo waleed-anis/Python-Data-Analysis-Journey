@@ -1,0 +1,13 @@
+Employee_ID,Name,Department,City,Experience_Years,Salary,Overtime_Hours,Performance_Rating,Bonus,Tax,Net_Salary
+E101,Ali,IT,Islamabad,8,60412,24,4,12082.0,6041.0,66453.0
+E102,Ali,IT,Karachi,8,68624,19,5,17156.0,6862.0,78918.0
+E103,Zara,Marketing,Karachi,1,73480,5,2,7348.0,7348.0,73480.0
+E104,Ali,IT,Lahore,3,103685,18,5,25921.0,10368.0,119238.0
+E105,Ahmed,Marketing,Lahore,4,51738,17,3,7761.0,5174.0,54325.0
+E106,Bilal,IT,Lahore,3,125277,8,2,12528.0,12528.0,125277.0
+E107,Ahmed,Finance,Karachi,6,90977,11,2,9098.0,9098.0,90977.0
+E108,Hina,IT,Karachi,9,121748,8,5,30437.0,12175.0,140010.0
+E109,Ahmed,Marketing,Lahore,2,148226,25,2,14823.0,14823.0,148226.0
+E110,Ahmed,HR,Lahore,1,50488,20,3,7573.0,5049.0,53012.0
+E111,Ahmed,HR,Lahore,8,69803,15,5,17451.0,6980.0,80274.0
+E112,Sara,Finance,Islamabad,7,81195,28,4,16239.0,8120.0,89314.0
