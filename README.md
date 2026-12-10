@@ -33,7 +33,7 @@ Python · Pandas · NumPy · Jupyter Notebook · VS Code · SQL (PostgreSQL) · 
 ## 🚀 How to run
 
 ```bash
-git clone https://github.com/waleedanis5/Python-Data-Analysis-Journey.git
+git clone https://github.com/waleed-anis/Python-Data-Analysis-Journey.git
 cd Python-Data-Analysis-Journey
 pip install pandas numpy matplotlib seaborn jupyter openpyxl
 jupyter notebook
@@ -48,7 +48,7 @@ jupyter notebook
 
 ## 📫 Author
 
-**Waleed Anis**: Karachi, Pakistan · [GitHub](https://github.com/waleedanis5)
+**Waleed Anis**: Karachi, Pakistan · [GitHub](https://github.com/waleed-anis)
 
 ## 📄 License
 
