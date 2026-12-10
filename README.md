@@ -21,7 +21,11 @@ My hands-on learning path from Python basics to real-world data analysis: data c
 
 ## 🗂️ Repository contents
 
-- **Notebooks:** `python.ipynb`, `Untitled.ipynb`, `Untitled1.ipynb`, `Untitled3.ipynb` (practice and analysis notebooks)
+- **Notebooks:**
+  - `python.ipynb`: Python basics (conditions, loops)
+  - `01_create_sample_datasets.ipynb`: building sample retail, employee and sales DataFrames
+  - `02_data_cleaning_and_employee_analysis.ipynb`: missing values, duplicates and feature columns on employee data
+  - `03_retail_sales_analysis.ipynb`: answering business questions on `retail_sales_big.csv`
 - **Retail datasets:** `retail_dataset_small.csv`, `retail_sales_big.csv`, `messy_retail_dataset.csv`
 - **Employee datasets:** `employee_dataset_small.csv`, `employee_large_dataset.xlsx`, `mini_employee_messy.xlsx`, `ESD.xlsx`
 - **Orders and sales datasets:** `mini_orders_messy.csv`, `mini_sales_messy.xlsx`, `company1.csv`
